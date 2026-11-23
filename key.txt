@@ -1,0 +1,6 @@
+apiKey: "AIzaSyCHqaohB-zJroDWIXPKTbGOscCnWfGe_nA",
+  authDomain: "ncs-student-tracker.firebaseapp.com",
+  projectId: "ncs-student-tracker",
+  storageBucket: "ncs-student-tracker.firebasestorage.app",
+  messagingSenderId: "52843387015",
+  appId: "1:52843387015:web:b667fad7e44e7a77dc0022"
